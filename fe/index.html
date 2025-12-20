@@ -223,8 +223,8 @@
                 //
                 
                 const url = user
-                    ? `http://localhost:3001/api/users/${user._id}`
-                    : `http://localhost:3001/api/users`;
+                    ? `https://ex4-cicd-docker-qtor.onrender.com/api/users/${user._id}`
+                    : `https://ex4-cicd-docker-qtor.onrender.com/api/users`;
                 const method = user ? "PUT" : "POST";
 
                 fetch(url, {
@@ -285,7 +285,7 @@
 
 
             const fetchUsers = () => {
-                const url = `http://localhost:3001/api/users?page=${page}&limit=${limit}&search=${search}`;
+                const url = `https://ex4-cicd-docker-qtor.onrender.com/api/users?page=${page}&limit=${limit}&search=${search}`;
                 fetch(url)
                     .then(res => res.json())
                     .then(data => {
@@ -309,7 +309,7 @@
 
             //delete
             const deleteUser = (id) => {
-                fetch(`http://localhost:3001/api/users/${id}`, {
+                fetch(`https://ex4-cicd-docker-qtor.onrender.com/api/users/${id}`, {
                     method: "DELETE"
                 })
                     .then(res => res.json())
